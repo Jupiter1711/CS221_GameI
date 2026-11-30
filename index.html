@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games 1 · Trò chơi trên lớp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Games 1</div>
+    <nav id="tabs" class="tabs" aria-label="Các vòng chơi"></nav>
+    <div class="right">
+      <div id="score" class="score" aria-label="Bảng điểm"></div>
+      <button id="resetScore" class="ghost small" title="Đặt lại điểm">Đặt lại</button>
+      <button id="fullscreen" class="ghost small" title="Toàn màn hình">⛶</button>
+    </div>
+  </header>
+  <main id="main" class="main"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
